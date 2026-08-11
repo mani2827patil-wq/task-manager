@@ -9,6 +9,10 @@ function addTask() {
     const li = document.createElement("li");
     li.textContent = task;
 
+    li.onclick = function () {
+        li.remove();
+    };
+
     document.getElementById("taskList").appendChild(li);
 
     input.value = "";
