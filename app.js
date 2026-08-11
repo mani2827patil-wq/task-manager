@@ -14,6 +14,7 @@ function addTask() {
     };
 
     document.getElementById("taskList").appendChild(li);
-
+    
     input.value = "";
+    //added comment 
 }
